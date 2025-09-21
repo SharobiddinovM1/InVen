@@ -1,0 +1,12 @@
+﻿using InVen.Domain.Entities;
+
+namespace InVen.DataAccess.Repositories;
+
+public interface IRepository<TEntity> where TEntity : Auditable
+{
+    Task<TEntity> InsertAsync(TEntity entity);
+    Task UpdateAsync(TEntity entity);
+    Task DeleteAsync(TEntity entity);
+    Task<TEntity> SelectAsync(int id);
+    IQueryable<TEntity> SelectAsQuaryable();
+}

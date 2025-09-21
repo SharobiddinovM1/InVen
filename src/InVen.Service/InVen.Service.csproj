@@ -6,4 +6,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\InVen.DataAccess\InVen.DataAccess.csproj" />
+    <ProjectReference Include="..\InVen.Domain\InVen.Domain.csproj" />
+  </ItemGroup>
+
 </Project>
